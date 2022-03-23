@@ -1,0 +1,5 @@
+Adding a usable custom race to the game currently takes a couple of steps:
+1. Get and install the [ModLoader](https://github.com/DW2MC/DW2ModLoader/releases/)
+2. Get and unpack the [Custom Races Enabler](https://cdn.discordapp.com/attachments/951520846642557018/954114578625757225/EnableCustomRaces.zip) to your mods directory.
+3. Edit races.xml in the data folder, adding your new race at the bottom. Make sure to change the <RaceId> to the next unused ID (20 in the unmodded base game). This should be enough for the new race to show up in the New Game screen.
+4. For the new race to be able to build any ships or stations, they need to be set up in ShipHulls.xml and there currently is no convenient way to do this. You can try the official [Data Editor](https://www.matrixgames.com/forums/download/file.php?id=562216), writing a custom script or lots of copy&paste and find&replace.
