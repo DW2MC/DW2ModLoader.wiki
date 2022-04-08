@@ -4,4 +4,10 @@ Here are some links to some Distant Worlds 2 Mods. 😄
 
 [Enable Custom Races](https://cdn.discordapp.com/attachments/951520846642557018/954114578625757225/EnableCustomRaces.zip) by Froce#8392
 
+[No More Spies](https://github.com/DW2MC/NoMoreSpies/releases) by ̑🅠#4344
+
+[Game Speed Unlock](https://github.com/DW2MC/GameSpeedUnlockMod/releases) by ̑🅠#4344
+
+[Music Track Transition Mod](https://github.com/DW2MC/MusicTrackTransitionMod/releases) by 🅠#4344
+
 Feel free to add your own mods here! 👍 
