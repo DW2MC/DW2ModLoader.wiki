@@ -10,6 +10,6 @@ Here are some links to some Distant Worlds 2 Mods. 😄
 
 [Music Track Transition Mod](https://github.com/DW2MC/MusicTrackTransitionMod/releases) by 🅠#4344
 
-[Halved Planet Spawn] (https://discord.com/channels/811584976839508019/951520846642557018/963340203643248721) by Olorin#9617
+[Halved Planet Spawn]https://discord.com/channels/811584976839508019/951520846642557018/963340203643248721) by Olorin#9617
 
 Feel free to add your own mods here! 👍 
