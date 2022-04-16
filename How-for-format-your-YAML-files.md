@@ -1,3 +1,5 @@
+_(This was contributed by SharkMolester / BFHKitteh)_
+
 It may be confusing at first, and I as a professional cook may be the wrong person to instruct you on how to do this, but let's begin.
 
 YAML threw me for a loop for a while, till I had a 'aha moment'.  You will likely be familiar with languages that use () or some such to denote beginnings and endings of functions and such.
