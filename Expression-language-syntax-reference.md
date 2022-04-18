@@ -92,6 +92,20 @@ In the context of a selection expression, (e.g. list item selection, e.g. `(...)
 
 In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
 
+## Objects and Collections
+
+### Member resolution
+
+`.` is used to resolve member fields and properties.
+
+Example: `A.B` will resolve the `B` member of `A`.
+
+### Index resolution
+
+`[expression]` where `expression` can be a number or full expression, performs an index resolution operation as necessary to access a collection member. The majority of indexes are zero based, it is probably safe to assume all of them are.
+This may be referred to as a subexpression or nested expression.
+
+Example: `A[11]` (or `A[8+3]`, etc.) will resolve index 11 in the collection of A. If A is a string, this will return the 12 character, otherwise it may return the 12th item.
 
 ## Operators
 
@@ -161,19 +175,4 @@ In the context of an empire specific definition (like `EmpirePolicy`), refers to
 |            | _(false, 0, null and blank strings are false)_ | `bool(32)` _is true_     |
 | type(A)    | Type description text                          | `type(something)`        |
 | v(A)       | Version conversion                             | `v("1.0.0.0-x+y")`       |
-
-## Objects and Collections
-
-### Member resolution
-
-`.` is used to resolve member fields and properties.
-
-Example: `A.B` will resolve the `B` member of `A`.
-
-### Index resolution
-
-`[expression]` where `expression` can be a number or full expression, performs an index resolution operation as necessary to access a collection member. The majority of indexes are zero based, it is probably safe to assume all of them are.
-This may be referred to as a subexpression or nested expression.
-
-Example: `A[11]` (or `A[8+3]`, etc.) will resolve index 11 in the collection of A. If A is a string, this will return the 12 character, otherwise it may return the 12th item.
 
