@@ -30,7 +30,7 @@ Example: `"Example."`, `"New\nlines\n"`
 /(?<![""\\])""(?:[^""\\]|\\.)*?""(?!=[""\\])/
 ```
 
-#### String Escape sequences:
+#### Escape sequences
 
 These are the same escape sequences as C#.
 
