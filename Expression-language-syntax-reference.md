@@ -155,8 +155,8 @@ In the context of an empire specific definition (like `EmpirePolicy`), refers to
 | count(A)   | Text length or collection count function       | `count("length")` _is 6_ |
 | isNaN(A)   | Not a number check                             | `isNaN(NaN)` _is true_   |
 | isInf(A)   | Infinity check                                 | `isInf(+Inf)` _is true_  |
-| txt(A)     | Text conversion function                       | `txt(32)` _is "32"_      |
-| num(A)     | Number conversion function                     | `num("32")` _is 32_      |
+| txt(A)     | Text conversion                                | `txt(32)` _is "32"_      |
+| num(A)     | Number conversion                              | `num("32")` _is 32_      |
 | bool(A)    | Bool conversion                                | `bool(0)` _is false_     |
 |            | _(false, 0, null and blank strings are false)_ | `bool(32)` _is true_     |
 | type(A)    | Type description text                          | `type(something)`        |
