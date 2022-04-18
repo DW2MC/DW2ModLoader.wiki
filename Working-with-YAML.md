@@ -10,5 +10,7 @@
 
 ### 4. To work on your mod, use VSC to open the entire folder your mod is inside so that it also reads the schema file.
 ![open_folder](https://user-images.githubusercontent.com/42029532/163753724-efb78c7f-ba6c-4d84-80f3-56d1ef89c751.png)
+![folder_opened](https://user-images.githubusercontent.com/42029532/163754616-82896f15-896a-44a5-93b7-c2662bf93714.png)
+
 
 ### The YAML schema will now give you suggestions for auto-completion while you work on your YAML mods and will also give you warnings on potential errors.
