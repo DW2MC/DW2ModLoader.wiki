@@ -2,7 +2,7 @@
 
 This document describes the syntax of expressions used inside of YAML to perform lookups, selections or calculations.
 
-Typically this is found after `$where` (`$where: item.Amount is 0`), inside of collection parenthesis of key expressions (`(item.Amount is 0):`), after numeric members `Amount: 32 * Scale`, or in explicit expression members (`$Description: SharedDescription concat "\nThis one is for Humans."`)
+Typically this is found after `$where` (`$where: item.Amount is 0`), inside of collection key expressions (surrounded by parentheses, `(item.Amount is 0):`), after numeric members `Amount: 32 * Scale`, or in explicit expression members (`$Description: SharedDescription concat "\nThis one is for Humans."`)
 
 ## Literals
 
