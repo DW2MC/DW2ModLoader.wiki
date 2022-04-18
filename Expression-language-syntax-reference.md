@@ -4,30 +4,6 @@ This document describes the syntax of expressions used inside of YAML to perform
 
 Typically this is found after `$where` (`$where: item.Amount is 0`), inside of collection parenthesis of key expressions (`(item.Amount is 0):`), after numeric members `Amount: 32 * Scale`, or in explicit expression members (`$Description: SharedDescription concat "\nThis one is for Humans."`)
 
-## Conditional and reserved symbols
-
-### `def`
-
-In the context of a definition, refers to the definition object.
-
-### `item`
-
-In the context of a collection, refers to the collection item.
-
-### `collection`
-
-In the context of a collection, refers to the collection itself.
-
-### `value`
-
-In the context of a field member, refers to the previous value.
-
-In the context of a selection expression, (e.g. list item selection, e.g. `(...)`) refers to the current value.
-
-### `empire`
-
-In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
-
 ## Literals
 
 ### Booleans
@@ -91,6 +67,31 @@ These are the same escape sequences as C#.
 |    -∞     | Same as above                               |                      |
 |    NaN    | Not a number                                | Probably a quiet NaN |
 |     e     | Natural logarithmic base                    | 2.71828182845905     |
+
+#### Conditional and reserved symbols
+
+##### `def`
+
+In the context of a definition, refers to the definition object.
+
+##### `item`
+
+In the context of a collection, refers to the collection item.
+
+##### `collection`
+
+In the context of a collection, refers to the collection itself.
+
+##### `value`
+
+In the context of a field member, refers to the previous value.
+
+In the context of a selection expression, (e.g. list item selection, e.g. `(...)`) refers to the current value.
+
+##### `empire`
+
+In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
+
 
 ## Operators
 
