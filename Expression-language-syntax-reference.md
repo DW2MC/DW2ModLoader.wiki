@@ -12,8 +12,8 @@ Normal base 10 decimal rules.
 
 Example: `10`, `12.34e+5`
 
-```regexp
-[-+]?[0-9]*\.?[0-9]+(?:e[-+]?[0-9]+)
+```js
+/[-+]?[0-9]*\.?[0-9]+(?:e[-+]?[0-9]+)/
 ```
 
 ### Strings
@@ -22,8 +22,8 @@ Normal string rules, double quotes.
 
 Example: `"Example."`, `"New\nlines\n"`
 
-```regexp
-(?<![""\\])""(?:[^""\\]|\\.)*?""(?!=[""\\])
+```js
+/(?<![""\\])""(?:[^""\\]|\\.)*?""(?!=[""\\])/
 ```
 
 #### String Escape sequences:
