@@ -101,7 +101,7 @@ In the context of an empire specific definition (like `EmpirePolicy`), refers to
 |       A - B        | Subtract                                  | Binary  |
 |       A − B        | Same as above                             | Binary  |
 |       A * B        | Multiply                                  | Binary  |
-|       A ∙ B        | Same as above                             | Binary  |
+|       A ∙ B        | Same as above (not a period)              | Binary  |
 |       A × B        | Same as above                             | Binary  |
 |       A / B        | Divide                                    | Binary  |
 |       A ÷ B        | Same as above                             | Binary  |
