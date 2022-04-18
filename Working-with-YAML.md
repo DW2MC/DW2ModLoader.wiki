@@ -14,3 +14,5 @@
 
 
 ### The YAML schema will now give you suggestions for auto-completion while you work on your YAML mods and will also give you warnings on potential errors.
+
+![image](https://user-images.githubusercontent.com/33945568/163759754-5e8554b4-18bf-478f-ac40-5ba5acaaaacb.png)
