@@ -132,7 +132,7 @@ These are the same escape sequences as C#.
 | type(A)    | Type description text                          | `type(something)`        |
 | v(A)       | Version conversion                             | `v("1.0.0.0-x+y")`       |
 
-## Objects
+## Objects and Collections
 
 ### Member resolution
 
