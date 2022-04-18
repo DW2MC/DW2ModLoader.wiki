@@ -6,7 +6,7 @@
 
 `true` and `false`
 
-## Numbers
+### Numbers
 
 Normal base 10 decimal rules.
 
@@ -16,7 +16,7 @@ Example: `10`, `12.34e+5`
 [-+]?[0-9]*\.?[0-9]+(?:e[-+]?[0-9]+)
 ```
 
-## Strings
+### Strings
 
 Normal string rules, double quotes.
 
@@ -26,7 +26,7 @@ Example: `"Example."`, `"New\nlines\n"`
 (?<![""\\])""(?:[^""\\]|\\.)*?""(?!=[""\\])
 ```
 
-### String Escape sequences:
+#### String Escape sequences:
 
 These are the same escape sequences as C#.
 
