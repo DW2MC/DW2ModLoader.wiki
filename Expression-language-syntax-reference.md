@@ -1,5 +1,33 @@
 # Syntax Reference
 
+This document describes the syntax of expressions used inside of YAML to perform lookups, selections or calculations.
+
+Typically this is found after `$where` (`$where: item.Amount is 0`), inside of collection parenthesis of key expressions (`(item.Amount is 0):`), after numeric members `Amount: 32 * Scale`, or in explicit expression members (`$Description: SharedDescription concat "\nThis one is for Humans."`)
+
+## Conditional and reserved symbols
+
+### `def`
+
+In the context of a definition, refers to the definition object.
+
+### `item`
+
+In the context of a collection, refers to the collection item.
+
+### `collection`
+
+In the context of a collection, refers to the collection itself.
+
+### `value`
+
+In the context of a field member, refers to the previous value.
+
+In the context of a selection expression, (e.g. list item selection, e.g. `(...)`) refers to the current value.
+
+### `empire`
+
+In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
+
 ## Literals
 
 ### Booleans
@@ -92,6 +120,7 @@ These are the same escape sequences as C#.
 |    A and not B     | Logical and not boolean combination       | Binary  | 
 |       A or B       | Logical or boolean combination            | Binary  | 
 |     A or not B     | Logical or boolean combination            | Binary  | 
+|     A concat B     | Text concatenation operation              | Binary  |
 |    A contains B    | Text, set or collection contains test     | Binary  |
 |     A starts B     | Text starts with test                     | Binary  |
 |      A ends B      | Text ends with test                       | Binary  |
@@ -146,3 +175,4 @@ Example: `A.B` will resolve the `B` member of `A`.
 This may be referred to as a subexpression or nested expression.
 
 Example: `A[11]` (or `A[8+3]`, etc.) will resolve index 11 in the collection of A. If A is a string, this will return the 12 character, otherwise it may return the 12th item.
+
