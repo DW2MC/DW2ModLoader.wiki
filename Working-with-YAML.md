@@ -1,8 +1,8 @@
 ### 1. [Install Visual Studio Code](https://code.visualstudio.com/)
 
 ### 2. Install the YAML extension
-On the extensions panel, search for and install RedHat's YAML extension.
-![RedHat's YAML extension](https://user-images.githubusercontent.com/42029532/163753531-4457a00c-4b28-4b70-8b7f-8d329796b907.png)
+On the extensions panel, search for and install Red Hat's YAML extension.
+![Red Hat's YAML extension](https://user-images.githubusercontent.com/42029532/163753531-4457a00c-4b28-4b70-8b7f-8d329796b907.png)
 
 ### 3. Extract [dw2mc-schema-vscode.zip](https://cdn.discordapp.com/attachments/951520846642557018/965431878448447599/dw2mc-schema-vscode.zip)
 Download and extract the above linked schema zip to the directory of the mod you are working on so that it's in the same folder as your .yml files. 
