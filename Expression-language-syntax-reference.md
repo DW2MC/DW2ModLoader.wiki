@@ -83,6 +83,7 @@ Otherwise this symbol's name should be reserved.
 ##### `collection`
 
 In the context of a collection, refers to the collection itself.
+
 So for example, in a `Government: ... Bonuses:` collection context, you have access to the collection itself.
 - The government's first bonus, `collection[0]`
 - The type of the first bonus, `collection[0].Type`
@@ -92,6 +93,7 @@ Otherwise this symbol's name should be reserved.
 ##### `item`
 
 In the context of a collection, refers to the collection item.
+
 So for example, in a `Government: ... Bonuses:` collection context, any fields on the [Bonus](./DistantWorlds.Types.Bonus) type are valid members.
 - The type of the bonus, `item.Type`
 
@@ -112,7 +114,7 @@ Otherwise this symbol's name should be reserved.
 
 ##### `empire`
 
-In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
+In the context of an empire specific definition (like [EmpirePolicy](./DistantWorlds.Types.EmpirePolicy)), refers to the Empire object.
 
 Currently this is only applicable to the `EmpirePolicy:` context.
 
@@ -121,6 +123,28 @@ Since this definition type can apply to multiple empires, you may want to expres
 This should always be of a [Empire](./DistantWorlds.Types.Empire) type object while in the context of an empire specific type.
 
 Otherwise this symbol's name should be reserved.
+
+##### `game`
+
+This refers to the [DWGame](./DistantWorlds2.DWGame) object. You can use this to get and compare the Game's version.
+
+Example: `v(game.Version) in versions "(,1.1)"`
+
+##### `galaxy`
+
+This refers to the [Galaxy](./DistantWorlds.Types.Galaxy) object.
+
+Generally this is only available in the context of a running game, such as during empire creation and updating of EmpirePolicy.
+
+Otherwise this symbol's name should be reserved.
+
+##### `loader`
+
+This refers to the [ModManager](./ModLoader.ModManager) object. You can use this to get and compare the Mod Loader's version.
+
+Example: `v(loader.Version) in versions "[1.2,)"`
+
+You may theoretically also use this to check for the existence of other mods. (Needs to be documented.)
 
 ## Objects and Collections
 
