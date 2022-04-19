@@ -163,40 +163,40 @@ Example: `A[11]` (or `A[8+3]`, etc.) will resolve index 11 in the collection of 
 
 ## Operators
 
-|     Expression     | Description                               | Arity   |
-|:------------------:|-------------------------------------------|:--------|
-|       A + B        | Add                                       | Binary  |
-|       A - B        | Subtract                                  | Binary  |
-|       A − B        | Same as above                             | Binary  |
-|       A * B        | Multiply                                  | Binary  |
-|       A ∙ B        | Same as above (not a period)              | Binary  |
-|       A × B        | Same as above                             | Binary  |
-|       A / B        | Divide                                    | Binary  |
-|       A ÷ B        | Same as above                             | Binary  |
-|       A ∶ B        | Same as above (not a colon)               | Binary  |
-|       A ∕ B        | Same as above                             | Binary  |
-|       A % B        | Modulus                                   | Binary  |
-|       A ^ B        | Raise to power                            | Binary  |
-|       A < B        | Less than comparison                      | Binary  |
-|       A > B        | Less than comparison                      | Binary  |
-|       A <= B       | Less than or equal to comparison          | Binary  |
-|       A >= B       | Less than or equal to comparison          | Binary  |
-|       A ≤ B        | Less than or equal to comparison          | Binary  |
-|       A ≥ B        | Greater than or equal to comparison       | Binary  |
-|       A is B       | Equal to comparison                       | Binary  |
-|     A is not B     | Not equal to comparison                   | Binary  |
-|      A and B       | Logical and boolean combination           | Binary  | 
-|    A and not B     | Logical and not boolean combination       | Binary  | 
-|       A or B       | Logical or boolean combination            | Binary  | 
-|     A or not B     | Logical or boolean combination            | Binary  | 
-|     A concat B     | Text concatenation operation              | Binary  |
-|    A contains B    | Text, set or collection contains test     | Binary  |
-|     A starts B     | Text starts with test                     | Binary  |
-|      A ends B      | Text ends with test                       | Binary  |
-|    A matches B     | Regular expression text match test        | Binary  |
-| A replace B with C | Regular expression text replace operation | Trinary |
-|     A repeat B     | Text repetition operation                 | Binary  |
-|  A in versions B   | Version range test (NuGet style SemVer)   | Binary  |
+|     Expression     | Description                                        | Arity   |
+|:------------------:|----------------------------------------------------|:--------|
+|       A + B        | Add                                                | Binary  |
+|       A - B        | Subtract                                           | Binary  |
+|       A − B        | Same as above                                      | Binary  |
+|       A * B        | Multiply                                           | Binary  |
+|       A ∙ B        | Same as above (not a period)                       | Binary  |
+|       A × B        | Same as above                                      | Binary  |
+|       A / B        | Divide                                             | Binary  |
+|       A ÷ B        | Same as above                                      | Binary  |
+|       A ∶ B        | Same as above (not a colon)                        | Binary  |
+|       A ∕ B        | Same as above                                      | Binary  |
+|       A % B        | Modulus                                            | Binary  |
+|       A ^ B        | Raise to power                                     | Binary  |
+|       A < B        | Less than comparison                               | Binary  |
+|       A > B        | Less than comparison                               | Binary  |
+|       A <= B       | Less than or equal to comparison                   | Binary  |
+|       A >= B       | Less than or equal to comparison                   | Binary  |
+|       A ≤ B        | Less than or equal to comparison                   | Binary  |
+|       A ≥ B        | Greater than or equal to comparison                | Binary  |
+|       A is B       | Equal to comparison                                | Binary  |
+|     A is not B     | Not equal to comparison                            | Binary  |
+|      A and B       | Logical and boolean combination                    | Binary  | 
+|    A and not B     | Logical and not boolean combination                | Binary  | 
+|       A or B       | Logical or boolean combination                     | Binary  | 
+|     A or not B     | Logical or boolean combination                     | Binary  | 
+|     A concat B     | Text concatenation operation                       | Binary  |
+|    A contains B    | Text, set or collection contains test              | Binary  |
+|     A starts B     | Text starts with test                              | Binary  |
+|      A ends B      | Text ends with test                                | Binary  |
+|    A matches B     | Regular expression text match test                 | Binary  |
+| A replace B with C | Regular expression text replace operation          | Trinary |
+|     A repeat B     | Text repetition operation                          | Binary  |
+|  A in versions B   | Version range test (NuGet style semantic versions) | Binary  |
 
 ## Built-in functions
 
