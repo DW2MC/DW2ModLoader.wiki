@@ -72,7 +72,7 @@ These are the same escape sequences as C#.
 
 ##### `def`
 
-In the context of a definition, refers to the definition object.
+In the context of a definition, refers to the [definition](./Content-definition-types) object.
 So for example, in a `Government:` context, any fields on the [Government](./DistantWorlds.Types.Government) definition type are valid members.
 - The ID of the government, `def.GovernmentId`
 - The government's name, `def.Name`
