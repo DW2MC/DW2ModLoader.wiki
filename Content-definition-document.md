@@ -1,4 +1,4 @@
-# Content definition document
+# Description
 
 The content definition document context.
 
