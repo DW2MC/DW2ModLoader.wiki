@@ -110,7 +110,7 @@ Currently this is only applicable to the `EmpirePolicy:` context.
 
 Since this definition type can apply to multiple empires, you may want to express different possibilities.
 
-This should always be of a `DistantWorlds.Types.Empire` type object while in the context of an empire specific type.
+This should always be of a [Empire](DistantWorlds.Types.Empire) type object while in the context of an empire specific type.
 
 ## Objects and Collections
 
