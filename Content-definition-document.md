@@ -7,6 +7,7 @@ This is the start of a content patch YAML document. This is where you pick which
 Each definition root context is named after it's [content definition type](./Content-definition-types) in Distant Worlds 2.
 
 ## Supported definition root contexts
+The following are all of the content definitions contexts currently supported.
  - [ArmyTemplate](./DistantWorlds.Types.ArmyTemplate#Content-definition-root-context)
  - [Artifact](./DistantWorlds.Types.Artifact#Content-definition-root-context)
  - [CharacterAnimation](./DistantWorlds.Types.CharacterAnimation#Content-definition-root-context)
