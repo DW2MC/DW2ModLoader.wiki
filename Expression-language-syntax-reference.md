@@ -94,6 +94,8 @@ Otherwise this symbol's name should be reserved.
 
 In the context of a collection, refers to the collection item.
 
+In the context of a selection expression, (e.g. list item selection, e.g. `(...)`) refers to the current item.
+
 So for example, in a `Government: ... Bonuses:` collection context, any fields on the [Bonus](./DistantWorlds.Types.Bonus) type are valid members.
 - The type of the bonus, `item.Type`
 
