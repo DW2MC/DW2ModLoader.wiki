@@ -73,14 +73,23 @@ These are the same escape sequences as C#.
 ##### `def`
 
 In the context of a definition, refers to the definition object.
-
-##### `item`
-
-In the context of a collection, refers to the collection item.
+So for example, in a `Government:` context, any fields on the Government definition type are valid members.
+- The ID of the government, `def.GovernmentId`
+- The government's name, `def.Name`
+- The government's first bonus' type, `def.Bonuses[0].Type`
 
 ##### `collection`
 
 In the context of a collection, refers to the collection itself.
+So for example, in a `Government: ... Bonuses:` collection context, you have access to the collection itself.
+- The government's first bonus, `collection[0]`
+- The type of the first bonus, `collection[0].Type`
+
+##### `item`
+
+In the context of a collection, refers to the collection item.
+So for example, in a `Government: ... Bonuses:` collection context, any fields on the [Bonus](./DistantWorlds.Types.Bonus) type are valid members.
+- The type of the bonus, `item.Type`
 
 ##### `value`
 
@@ -88,9 +97,20 @@ In the context of a field member, refers to the previous value.
 
 In the context of a selection expression, (e.g. list item selection, e.g. `(...)`) refers to the current value.
 
+For example, when you're updating a value using an `update` or `update-all` instruction,
+- To get the previous value, you can just refer to `value`
+- To replace some text in a previous `Description:` field, you can express it as,<br/>
+  `$Description: value replace "Technocracy government type is only available to the Ackdarian race." with "All your base are belong to us."`
+
 ##### `empire`
 
 In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
+
+Currently this is only applicable to the `EmpirePolicy:` context.
+
+Since this definition type can apply to multiple empires, you may want to express different possibilities.
+
+This should always be of a `DistantWorlds.Types.Empire` type object while in the context of an empire specific type.
 
 ## Objects and Collections
 
