@@ -142,7 +142,7 @@ Otherwise this symbol's name should be reserved.
 
 This refers to the [ModManager](./ModLoader.ModManager) object. You can use this to get and compare the Mod Loader's version.
 
-Example: `v(loader.Version) in versions "[1.2,)"`
+Example: `loader.Version in versions "[1.2,)"`
 
 You may theoretically also use this to check for the existence of other mods. (Needs to be documented.)
 
