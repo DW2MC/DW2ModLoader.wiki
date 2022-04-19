@@ -73,10 +73,12 @@ These are the same escape sequences as C#.
 ##### `def`
 
 In the context of a definition, refers to the definition object.
-So for example, in a `Government:` context, any fields on the Government definition type are valid members.
+So for example, in a `Government:` context, any fields on the [Government](./DistantWorlds.Types.Government) definition type are valid members.
 - The ID of the government, `def.GovernmentId`
 - The government's name, `def.Name`
 - The government's first bonus' type, `def.Bonuses[0].Type`
+
+Otherwise this symbol's name should be reserved.
 
 ##### `collection`
 
@@ -85,11 +87,15 @@ So for example, in a `Government: ... Bonuses:` collection context, you have acc
 - The government's first bonus, `collection[0]`
 - The type of the first bonus, `collection[0].Type`
 
+Otherwise this symbol's name should be reserved.
+
 ##### `item`
 
 In the context of a collection, refers to the collection item.
 So for example, in a `Government: ... Bonuses:` collection context, any fields on the [Bonus](./DistantWorlds.Types.Bonus) type are valid members.
 - The type of the bonus, `item.Type`
+
+Otherwise this symbol's name should be reserved.
 
 ##### `value`
 
@@ -102,6 +108,8 @@ For example, when you're updating a value using an `update` or `update-all` inst
 - To replace some text in a previous `Description:` field, you can express it as,<br/>
   `$Description: value replace "Technocracy government type is only available to the Ackdarian race." with "All your base are belong to us."`
 
+Otherwise this symbol's name should be reserved.
+
 ##### `empire`
 
 In the context of an empire specific definition (like `EmpirePolicy`), refers to the Empire object.
@@ -110,7 +118,9 @@ Currently this is only applicable to the `EmpirePolicy:` context.
 
 Since this definition type can apply to multiple empires, you may want to express different possibilities.
 
-This should always be of a [Empire](DistantWorlds.Types.Empire) type object while in the context of an empire specific type.
+This should always be of a [Empire](./DistantWorlds.Types.Empire) type object while in the context of an empire specific type.
+
+Otherwise this symbol's name should be reserved.
 
 ## Objects and Collections
 
