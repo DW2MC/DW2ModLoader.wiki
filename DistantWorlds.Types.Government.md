@@ -11,6 +11,14 @@ Available instructions: `state`, `add`, `template`, `remove`, `remove-all`, `upd
 Government:
   - add: # or - update:
       $GovernmentId: MyNewLoremIpsumGov
+      Name: Lorem ipsum
+      Description: >- # https://yaml-multiline.info/
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Proin vehicula porta justo, eu lacinia erat condimentum et.
+        Suspendisse semper ut lectus in efficitur.
+
+        Ut interdum lacus sed est ornare elementum vehicula maximus sapien.
+        Donec sed ipsum tortor.
       LeaderTitle: Lorem Ipsum
       CabinetTitle: ''
       EconomicFactors:
@@ -104,14 +112,6 @@ Government:
         Description: ''
         Sources: []
         SourceAmounts: []
-      Name: Lorem ipsum
-      Description: >- # https://yaml-multiline.info/
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-        Proin vehicula porta justo, eu lacinia erat condimentum et.
-        Suspendisse semper ut lectus in efficitur.
-
-        Ut interdum lacus sed est ornare elementum vehicula maximus sapien.
-        Donec sed ipsum tortor.
       ImageFilename: ''
 ```
 
