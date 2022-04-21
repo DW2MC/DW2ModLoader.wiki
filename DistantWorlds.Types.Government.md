@@ -73,26 +73,16 @@ Government:
       - Lorem
       - Ipsum
       Biases:
-      - Index: 0
-        Factor: 0.6
-      - Index: 1
-        Factor: 0.2
-      - Index: 2
-        Factor: 0.4
-      - Index: 3
-        Factor: -0.3
-      - Index: 4
-        Factor: -0.2
-      - Index: 5
-        Factor: -0.6
-      - Index: 6
-        Factor: -0.1
-      - Index: 7
-        Factor: -0.4
-      - Index: 8
-        Factor: -0.7
-      - Index: 9
-        Factor: 0.8
+      - { Index: 0, Factor: 0.6 }
+      - { Index: 1, Factor: 0.2 }
+      - { Index: 2, Factor: 0.4 }
+      - { Index: 3, Factor: -0.3 }
+      - { Index: 4, Factor: -0.2 }
+      - { Index: 5, Factor: -0.6 }
+      - { Index: 6, Factor: -0.1 }
+      - { Index: 7, Factor: -0.4 }
+      - { Index: 8, Factor: -0.7 }
+      - { Index: 9, Factor: 0.8 }
       Bonuses:
       - Type: ColonyPopulationGrowthRate
         Amount: 0.05
@@ -108,86 +98,6 @@ Government:
           - 2
       - Type: WarWearinessReduction
         Amount: -0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: CounterEspionage
-        Amount: -0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: Diplomacy
-        Amount: 0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: ResearchAll
-        Amount: 0.05
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: ColonyHappiness
-        Amount: 0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: TroopRecruitment
-        Amount: -0.2
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: TroopRecoveryRate
-        Amount: -0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: TroopMaintenance
-        Amount: -0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: ColonyCorruptionReduction
-        Amount: 0.2
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: TourismIncome
-        Amount: 0.1
-        AppliesTo: Empire
-        FilterId: 0
-        DiscoveryLevel: 0
-        Description: ''
-        Sources: []
-        SourceAmounts: []
-      - Type: TradeIncome
-        Amount: 0.15
         AppliesTo: Empire
         FilterId: 0
         DiscoveryLevel: 0
