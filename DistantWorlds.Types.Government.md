@@ -2,11 +2,11 @@
 
 This describes an empire government.
 
-# Content definition root context
+## Content definition root context
 
 Available instructions: `state`, `add`, `template`, `remove`, `remove-all`, `update`, `update-all`
 
-## Add / Update Template
+### Add / Update Template
 ```yml
 Government:
   - add:
