@@ -10,7 +10,7 @@ Available instructions: `state`, `add`, `template`, `remove`, `remove-all`, `upd
 ```yml
 Government:
   - add: # or - update:
-      GovernmentId: 0
+      $GovernmentId: MyNewLoremIpsumGov
       LeaderTitle: Lorem Ipsum
       CabinetTitle: ''
       EconomicFactors:
