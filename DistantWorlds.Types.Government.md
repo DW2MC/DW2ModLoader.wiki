@@ -9,7 +9,7 @@ Available instructions: `state`, `add`, `template`, `remove`, `remove-all`, `upd
 ### Add / Update Template
 ```yml
 Government:
-  - add:
+  - add: # or - update:
       GovernmentId: 0
       LeaderTitle: Lorem Ipsum
       CabinetTitle: ''
