@@ -195,7 +195,7 @@ Government:
         Sources: []
         SourceAmounts: []
       Name: Lorem ipsum
-      Description: >-
+      Description: >- # https://yaml-multiline.info/
         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
         Proin vehicula porta justo, eu lacinia erat condimentum et.
         Suspendisse semper ut lectus in efficitur.
