@@ -55,7 +55,8 @@ ShipHull:
           Type: Weapon # Weapon, Engine, Sensor, Defense, General
           MaximumComponentSize: 120
           MeshName: '#weapon0' # name of the mesh (External hardpoint displayed on the hull of the ship.  Several components may occupy the same hardpoint.  These meshes and their names are created/ described in the actual 3D data of the ship, found in a Bundle, elsewhere.)
-          RotationHalfArcRange: 2.356
+          RotationHalfArcRange: 2.356 # 90 deg: 0.79, 135 deg: 1.18, 180 deg: 1.57, 225 deg: 1.96, 270 deg: 2.36, 360 deg: 3.14 (thanks to: KeCzajkowski)
+
           DisplayEffectRescaleFactor: 
             X: 0
             Y: 0
@@ -317,7 +318,20 @@ ShipHull:
         Ut interdum lacus sed est ornare elementum vehicula maximus sapien.
         Donec sed ipsum tortor.
       ImageFilename: Ships/Haakonish/Images/escort
-      RunningLights: [] # unknown effect, meshes?
+      RunningLights: # Leave blank unless the Hull has this mesh, will crash game on galaxy gen.  This example Mesh was taken from another ship, it must be removed for Haakonish/escort to be used.
+        - MeshName: '#Runninglight0'
+          Position:
+            X: 0
+            Y: 0
+            Z: 0
+          Color:
+            R: 0
+            G: 255
+            B: 0
+            A: 255
+          TimingOffset: 0.25
+          LightTimeOn: 0.5
+          LightTimeOff: 0.5
       Emitters: [] # unknown effect, meshes?
       Modules: [] # unknown effect, meshes?
       UnusedModelNodeIds: [] # unknown effect
