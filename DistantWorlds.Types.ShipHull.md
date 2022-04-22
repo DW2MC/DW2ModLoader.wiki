@@ -1,6 +1,6 @@
 # Definition object
 
-This describes a Ship Hull's attributes.  Some 3-D information is included in this file, but 
+This describes a Ship Hull's attributes.
 
 ## Content definition root context
 
