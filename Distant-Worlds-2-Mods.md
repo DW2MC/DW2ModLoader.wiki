@@ -12,4 +12,6 @@ Here are some links to some Distant Worlds 2 Mods. 😄
 
 [Halved Planet Spawn](https://cdn.discordapp.com/attachments/951520846642557018/963340203504844850/HalvedPlanetSpawn.zip) by Olorin#9617
 
+[Civilian Ships Only Use Point Defence](https://github.com/rc0004/Civilian-PD-Only/releases) by Olorin#9617
+
 Feel free to add your own mods here! 👍 
