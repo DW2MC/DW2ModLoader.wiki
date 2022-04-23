@@ -191,7 +191,7 @@ Example: `A[11]` (or `A[8+3]`, etc.) will resolve index 11 in the collection of 
 |    A and not B     | Logical and not boolean combination                | Binary  | 
 |       A or B       | Logical or boolean combination                     | Binary  | 
 |     A or not B     | Logical or boolean combination                     | Binary  | 
-|     A concat B     | Text concatenation operation                       | Binary  |
+|       A .. B       | Text concatenation operation                       | Binary  |
 |    A contains B    | Text, set or collection contains test              | Binary  |
 |     A starts B     | Text starts with test                              | Binary  |
 |      A ends B      | Text ends with test                                | Binary  |
