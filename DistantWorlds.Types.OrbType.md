@@ -47,12 +47,12 @@ OrbType:
     A: 255
   AmbientLightIntensity: 0.039999999105930328
   LandSpecularIntensityModifier: 0.10000000149011612
-  StarColor: &o1
+  StarColor: &o1 #Alias for a colour
     R: 255
     G: 255
     B: 255
     A: 255
-  StarLightColor: *o1
+  StarLightColor: *o1 #Alias for a colour
   StarColorVariationFactor: 0.10000000149011612
   StarBrightnessFactor: 1
   ColorBlendNoiseFactor: 0.25
