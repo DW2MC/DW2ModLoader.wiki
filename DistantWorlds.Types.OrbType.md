@@ -242,7 +242,7 @@ OrbType:
   StarProbability:
     OrbTypeId: 0
     Factor: 0.44999998807907104 
-  ChildTypes:
+  ChildTypes: #All the different planet types that can spawn around the star. Add up all relevant factor scores and calculate proportion for Prob()
   - OrbTypeId: 7
     Factor: 0.007
   - OrbTypeId: 8
