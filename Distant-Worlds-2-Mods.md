@@ -14,4 +14,8 @@ Here are some links to some Distant Worlds 2 Mods. 😄
 
 [Civilian Ships Only Use Point Defence](https://github.com/rc0004/Civilian-PD-Only/releases) by Olorin#9617
 
+[Planetary Asteroid Spawn Adjustment](https://github.com/PyroDesu/DW2-Planetary-Asteroid-Spawn-Adjustment/releases) by PyroDesu#5971
+
+[Government Unlocker](https://github.com/PyroDesu/DW2-Government-Unlocker/releases) by PyroDesu#5971
+
 Feel free to add your own mods here! 👍 
