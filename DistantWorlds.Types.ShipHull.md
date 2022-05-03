@@ -13,7 +13,7 @@ ShipHull:
   - add: # or - update:
       $ShipHullId: MyNewShipHull
       RaceId: 3
-      Role: Escort # Escort, Frigate, Destroyer, Cruiser, Battleship, Carrier, TroopTransport, 
+      Role: Escort # Escort, Frigate, Destroyer, Cruiser, CapitalShip, Carrier, TroopTransport, 
 #FuelTanker, ExplorationShip, ConstructionShip, FreighterSmall, FreighterMedium, FreighterLarge, 
 #PassengerShip, MiningShip, ColonyShip, DefensiveBase, MiningStation, ResearchStation, 
 #MonitoringStation, ResortBase, SpaceportSmall, SpaceportMedium, SpaceportLarge, FighterInterceptor, 
