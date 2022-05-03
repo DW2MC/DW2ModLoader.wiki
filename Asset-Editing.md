@@ -22,6 +22,9 @@ If you're unsure what type a file is you can use `.\dw2bm id <file path>` to ide
 For textures use `.\dw2bm xt <source file> <destination file>` where the destination must be a .dds file.
 For sounds it's `.\dw2bm xs <source file> <destination file>` where the destination can have any extension that FFmpeg can handle.
 If you want to convert many files you can also use `.\dw2bm xs <source pattern> <destination folder> <file extension>`. (Same thing for textures soon(tm))\
+\
+**IMPORTANT: You need to have [FFmpeg](https://ffmpeg.org/) installed and it's binaries path added to your PATH environment variable for sound conversions.**  
+\
 So to convert all the sound files we extracted earlier: `.\dw2bm.exe xs "./extracted_sounds/**" "./source_sounds/" ogg` will convert all these sounds to ogg format and place them in 'source sounds'. (Note: Quality of the extracted sounds is currently terrible.)
 
 # Converting files back to Xenko's format and setting up your mod
