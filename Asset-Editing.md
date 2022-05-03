@@ -25,7 +25,7 @@ If you want to convert many files you can also use `.\dw2bm xs <source pattern> 
 \
 **IMPORTANT: You need to have [FFmpeg](https://ffmpeg.org/) installed and it's binaries path added to your PATH environment variable for sound conversions.**  
 \
-So to convert all the sound files we extracted earlier: `.\dw2bm.exe xs "./extracted_sounds/**" "./source_sounds/" ogg` will convert all these sounds to ogg format and place them in 'source sounds'. (Note: Quality of the extracted sounds is currently terrible.)
+So to convert all the sound files we extracted earlier: `.\dw2bm.exe xs "./extracted_sounds/**" "./source_sounds/" ogg` will convert all these sounds to ogg format and place them in 'source sounds'.
 
 # Converting files back to Xenko's format and setting up your mod
 Example: `.\dw2bm.exe sx "./source_sounds/**" "./mods/MyMod/assets/" "./"`  
