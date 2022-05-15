@@ -2,7 +2,7 @@
 
 ### Using the ModLoader
 
-- [[Installation]]
+- [[Installation and Usage]]
 - [[Finding and Installing mods]]
 - [[Creating mods]]
 - [[Enable Debug Logging]]
