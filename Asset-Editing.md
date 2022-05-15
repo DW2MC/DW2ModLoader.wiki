@@ -14,7 +14,8 @@ Before getting started you will need to install the [Mod Loader](https://github.
     * `.\dw2bm ls Abandoned Ships/**/*spaceport*` lists only lists files inside 'Ships' containing 'spaceport' in the filename.
     
 5. For this example we will extract everything in a 'Sounds' directory in the 'CoreContent' bundle to some different folder inside the DW2 installation:\
-`.\dw2bm ex CoreContent Sounds/** ./extracted_sounds/` which should give you something like this:
+`.\dw2bm ex CoreContent Sounds/** ./extracted_sounds/` which should give you something like this:\
+\
 ![grafik](https://user-images.githubusercontent.com/8515865/166572765-ab482a92-0138-4245-aacb-353e7c9ac42d.png)
 6. Now we probably want to convert these extracted files, which are still in Xenko's (the game engine) internal format, to something we can use.
 This is currently only supported for Textures and Sounds, while shaders (.xksl extension) can immediately be edited with a text editor.
@@ -25,7 +26,9 @@ If you want to convert many files you can also use `.\dw2bm xs <source pattern> 
 \
 **IMPORTANT: You need to have [FFmpeg](https://ffmpeg.org/) installed and it's binaries path added to your PATH environment variable for sound conversions.**  
 \
-So to convert all the sound files we extracted earlier: `.\dw2bm.exe xs "./extracted_sounds/**" "./source_sounds/" ogg` will convert all these sounds to ogg format and place them in 'source sounds'.
+So to convert all the sound files we extracted earlier:\
+`.\dw2bm.exe xs "./extracted_sounds/**" "./source_sounds/" ogg`\
+will convert all these sounds to ogg format and place them in 'source sounds'.
 
 # Converting files back to Xenko's format and setting up your mod
 Example: `.\dw2bm.exe sx "./source_sounds/**" "./mods/MyMod/assets/" "./"`  
